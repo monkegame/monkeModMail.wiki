@@ -6,7 +6,8 @@ when you first start your server after adding the plugin, it'll tell you to conf
 #### Section: ``discord``
 
 - ``bot-token`` -
-this is where you put the token for the Discord connection. if you don't have a token, the plugin __*will not*__ work! don't know how to get a discord bot token? follow the tutorial on the other page.
+this is where you put the token for the Discord connection. if you don't have a token, the plugin __*will not*__ work! don't know how to get a discord bot token? follow the tutorial on the other page. 
+> Note: if you use DiscordSRV already, you can use the same token.
 
 - ``logging-channel`` - 
 you can set this manually by getting the channel id, or running ``<prefix>log channel <channel>`` when the server is online.
