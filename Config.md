@@ -31,3 +31,8 @@ cooldown of the /modmail command. default is also 30 seconds.
 #### Section: ``report-reasons``
 
 this section just adds the categories for which people can get reported. put the worst offences down on the list, as they're weighed in more. add as many as you want, but do keep in mind that the more you add, the more unreliable your Distrust will become.
+
+
+### Permission nodes
+
+if you want to block certain players from accessing /report and /modmail, the respective permissions nodes are ``monkemodmail.report`` and ``monkemodmail.modmail``
