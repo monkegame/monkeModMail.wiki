@@ -14,8 +14,8 @@ It's quite simple, really.
 
 > ![](https://naomi.s-ul.eu/RC5xKq3y)
 
-5. It's ALIVE!! Now, click the "Copy" button.
-### It's VERY important that you don't share the token with ANYONE else.
+5. It's ALIVE!! Now, click the "Copy" button under the token section.
+> You should _not_ share the token with other people. Don't worry though, monkeModMail does not do any weird things and never will!
 
 6. Paste the token into the config.yml at the ``bot-token`` option.
 
