@@ -27,4 +27,6 @@ It's quite simple, really.
 
 3. Paste it into the permissions calculator, and tick the "Administrator" box. Don't worry! The bot will not do anything scary!
 
-4. You're done! Enjoy! 
+4. Click the link and invite the bot to the correct server!
+
+5. You're done! Enjoy! 
