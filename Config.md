@@ -10,13 +10,13 @@ this is where you put the token for the Discord connection. if you don't have a 
 > Note: if you use DiscordSRV already, you can use the same token.
 
 - ``logging-channel`` - 
-you can set this manually by getting the channel id, or running ``<prefix>log channel <channel>`` when the server is online.
+the channel where player reports are logged. you can set this manually by getting the channel id, or running ``<prefix>log channel <channel>`` when the server is online.
+
+- ``modmail-channel`` - 
+the channel where modmails are sent to. you can also set this manually by getting the channel id, or running ``<prefix>modmail channel <channel>`` when the server is online.
 
 - ``bot-prefix`` -
 the prefix the bot uses before commands. by default, this is ``!``.
-
-- ``access-role`` -
-the role needed to be able to change the settings. just put in the name, or run ``<prefix>log role <nameOfRole>``
 
 #### Section: ``command-cooldowns``
 
@@ -26,7 +26,7 @@ cooldown of the /report command. default is 30 seconds.
 - ``modmail-cooldown`` - 
 cooldown of the /modmail command. default is also 30 seconds.
 
-> **Please set these to a high enough value to prevent people from spamming your logging channel!**
+> **Please set these to a high enough value to prevent people from spamming your channels!**
 
 #### Section: ``report-reasons``
 
