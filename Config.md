@@ -1,4 +1,4 @@
-welcome to the configuration page. here, all the config options will be explained.
+welcome to the configuration page. here, all the config options (and more!) will be explained.
 
 when you first start your server after adding the plugin, it'll tell you to configure the plugin.
 
@@ -36,3 +36,7 @@ this section just adds the categories for which people can get reported. put the
 ### Permission nodes
 
 if you want to block certain players from accessing /report and /modmail, the respective permissions nodes are ``monkemodmail.report`` and ``monkemodmail.modmail``
+
+### Discord permissions
+
+To edit the settings of the bot, you need at least the "Manage Messages" permission.
